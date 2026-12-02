@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="58135c0c-ffe9-4749-884f-f8d22816fe02">
+  <producedTypes>
+    <refType typeId="2d9c0e00-b787-4963-9b61-d47a79879878" valueTypeId="e4802b6a-5006-47c3-a80a-269fa1258f35"/>
+    <listType typeId="0ee544ab-ab81-4186-a7d8-58e18e0ec4c7" valueTypeId="383c1a43-d17b-4e92-b971-475935a56e80"/>
+    <managerType typeId="98326116-5071-423e-956f-510a4521a3e8" valueTypeId="28c00644-1551-4e55-b4f2-8c9a2a227973"/>
+  </producedTypes>
+  <name>HTTP_РазделыAPI</name>
+  <synonym>
+    <key>ru</key>
+    <value>Разделы API</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="c457c6a6-b8ba-4859-b53d-3b27caf53f10">
+    <name>Авторизация</name>
+    <synonym>
+      <key>ru</key>
+      <value>Авторизация</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="d56c8600-da83-478b-a428-2513b6226556">
+    <name>Документы</name>
+    <synonym>
+      <key>ru</key>
+      <value>Документы</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="3f4ccd8a-55ed-47d6-955e-e88c11c86f5b">
+    <name>КодыИдентификации</name>
+    <synonym>
+      <key>ru</key>
+      <value>Коды идентификации</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="01886f68-30da-45b2-b07f-4fb42a3cae5c">
+    <name>Выгрузки</name>
+    <synonym>
+      <key>ru</key>
+      <value>Выгрузки</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="fb5b354b-0b75-45a9-a625-c9d476043e3f">
+    <name>СправочникиAPI</name>
+    <synonym>
+      <key>ru</key>
+      <value>Справочники API</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

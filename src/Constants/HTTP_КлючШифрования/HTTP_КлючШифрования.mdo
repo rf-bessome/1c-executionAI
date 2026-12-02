@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Constant xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="2bac1618-4f40-40b1-a040-c42d8ee45a25">
+  <producedTypes>
+    <managerType typeId="5011afcf-1562-4d81-b586-e0180c1bf40a" valueTypeId="0953a1fa-6f52-4c88-bdf1-bb4ed8f22b39"/>
+    <valueManagerType typeId="a287fc6b-0ea7-415d-bc1d-05b678b0de16" valueTypeId="da4b1486-0f67-44ef-b13a-ffb15a2e848f"/>
+    <valueKeyType typeId="9560be77-ea82-459d-bcd3-e7934825a028" valueTypeId="8c9be443-4057-41b7-a7f7-bdcf2b9501a0"/>
+  </producedTypes>
+  <name>HTTP_КлючШифрования</name>
+  <synonym>
+    <key>ru</key>
+    <value>Ключ шифрования секретов</value>
+  </synonym>
+  <type>
+    <types>String</types>
+    <stringQualifiers>
+      <length>100</length>
+    </stringQualifiers>
+  </type>
+  <useStandardCommands>true</useStandardCommands>
+  <minValue xsi:type="core:UndefinedValue"/>
+  <maxValue xsi:type="core:UndefinedValue"/>
+  <dataLockControlMode>Managed</dataLockControlMode>
+</mdclass:Constant>

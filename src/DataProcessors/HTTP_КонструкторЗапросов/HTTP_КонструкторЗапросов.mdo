@@ -1,0 +1,120 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:DataProcessor xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="63e1b955-3417-4274-9940-1d7d38cd4e13">
+  <producedTypes>
+    <objectType typeId="f25fb9c8-f02d-4d77-b8c4-9a99e066f590" valueTypeId="ee8501cc-d4ad-4371-94ce-3d7d079285f8"/>
+    <managerType typeId="f863a243-16f7-4398-97a4-08846a85e2a1" valueTypeId="bd97e74e-2317-499c-a4b0-f73acd95c92d"/>
+  </producedTypes>
+  <name>HTTP_КонструкторЗапросов</name>
+  <synonym>
+    <key>ru</key>
+    <value>Конструктор запросов</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <defaultForm>DataProcessor.HTTP_КонструкторЗапросов.Form.Форма</defaultForm>
+  <attributes uuid="3727a4f9-5ed7-4512-beb2-1f44450ae2d4">
+    <name>ВнешняяСистема</name>
+    <synonym>
+      <key>ru</key>
+      <value>Внешняя система</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.HTTP_APIВнешнихСистем</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="3af5f8ac-742f-4a43-850e-c6e4015756da">
+    <name>Шаблон</name>
+    <synonym>
+      <key>ru</key>
+      <value>Шаблон метода</value>
+    </synonym>
+    <type>
+      <types>CatalogRef.HTTP_ШаблоныВнешнегоAPI</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="2cec5a31-1616-4fe7-a540-9089e14c1391">
+    <name>Токен</name>
+    <synonym>
+      <key>ru</key>
+      <value>Токен</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="450fae21-ad75-4f76-815c-6abfbefe98a2">
+    <name>АдресЗапроса</name>
+    <synonym>
+      <key>ru</key>
+      <value>Адрес запроса</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="1cd3b32d-442f-4071-9970-866aa04c256e">
+    <name>ТелоJSON</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тело запроса (JSON)</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="2ed2e5ff-9eb2-4b8f-b9eb-95ee992893d0">
+    <name>КодОтвета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Код ответа</value>
+    </synonym>
+    <type>
+      <types>Number</types>
+      <numberQualifiers>
+        <precision>3</precision>
+      </numberQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <attributes uuid="024bf905-81a7-44ef-b30b-2b694b298969">
+    <name>ТелоОтвета</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тело ответа</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+  </attributes>
+  <forms uuid="7c7e7945-0b13-4dd9-b70e-3aedd47ae59f">
+    <name>Форма</name>
+    <synonym>
+      <key>ru</key>
+      <value>Конструктор запросов</value>
+    </synonym>
+  </forms>
+</mdclass:DataProcessor>

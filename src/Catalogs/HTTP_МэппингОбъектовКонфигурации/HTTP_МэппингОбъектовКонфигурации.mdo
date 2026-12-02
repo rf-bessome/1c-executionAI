@@ -1,0 +1,226 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="eb51906d-8485-47c1-8adf-5cb5ab736181">
+  <producedTypes>
+    <objectType typeId="83ebee95-94c6-4fdb-aadc-d33a25643f20" valueTypeId="6ae191e5-14ef-4972-b6dd-ab695bc61eed"/>
+    <refType typeId="fade0f4a-81b6-4e21-88af-8e611d10cefc" valueTypeId="86c51a7f-2213-44e1-bc1d-1942d9abcc69"/>
+    <selectionType typeId="9e292687-62a4-4fdc-8df5-f06c4dc547bf" valueTypeId="a95a1ddf-48e9-49c3-bc43-818ba34279bb"/>
+    <listType typeId="43142813-ef25-43cd-91d7-717cc5d2e4db" valueTypeId="7cef009e-c217-413c-b8d7-24d00c116378"/>
+    <managerType typeId="5a918b49-d50c-411b-a3f4-8e98a021b431" valueTypeId="b550a6cd-8fcd-4335-b9f4-afc878f762a6"/>
+  </producedTypes>
+  <name>HTTP_МэппингОбъектовКонфигурации</name>
+  <synonym>
+    <key>ru</key>
+    <value>Мэппинг объектов конфигурации</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>Мэппинг объекта конфигурации</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>Мэппинги объектов конфигурации</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.HTTP_МэппингОбъектовКонфигурации.Form.ФормаЭлемента</defaultObjectForm>
+  <attributes uuid="77a2a345-bb8f-4eaa-81b9-beb7230c295c">
+    <name>ПолноеИмяОбъекта</name>
+    <synonym>
+      <key>ru</key>
+      <value>Полное имя объекта</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>300</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="d66560ba-a629-4868-9471-ebc839e1e33a">
+    <name>ИмяXDTOТипа</name>
+    <synonym>
+      <key>ru</key>
+      <value>Имя XDTO-типа</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="ef82f8b0-dabb-4ca0-9403-ecad257c71b8">
+    <name>ПространствоИмёнXSD</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пространство имён XSD</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>300</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="2a816bd0-c5f9-45f7-ae8d-98b1729b9350">
+    <name>КорневойЭлемент</name>
+    <synonym>
+      <key>ru</key>
+      <value>Корневой элемент</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="7c052011-3a9f-4914-ba03-89eb93525d05">
+    <name>Описание</name>
+    <synonym>
+      <key>ru</key>
+      <value>Описание</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <tabularSections uuid="70ab7013-e62d-4fe7-94a9-0f2399a1a6fc">
+    <producedTypes>
+      <objectType typeId="8dc36251-6dfa-47e5-9f3d-13798df3d093" valueTypeId="051107c2-72e1-4002-a242-42d1c5a61634"/>
+      <rowType typeId="46def68f-6460-4e3f-baf4-19fe574bd3d9" valueTypeId="e96f6d4f-499a-4061-8614-a8ea1aabe2df"/>
+    </producedTypes>
+    <name>ПоляМэппинга</name>
+    <synonym>
+      <key>ru</key>
+      <value>Поля мэппинга</value>
+    </synonym>
+    <attributes uuid="ae11e2da-6d86-468d-b427-750cb4d1508d">
+      <name>ИмяПоляОбъекта</name>
+      <synonym>
+        <key>ru</key>
+        <value>Имя поля объекта</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>300</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="5ebd2d67-0687-4052-8ab2-7ca1978a3fe4">
+      <name>ПутьXDTO</name>
+      <synonym>
+        <key>ru</key>
+        <value>Путь XDTO</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>300</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="ce823123-04a8-44b6-a61e-0ba9bec9ff1e">
+      <name>ТипXSD</name>
+      <synonym>
+        <key>ru</key>
+        <value>Тип XSD</value>
+      </synonym>
+      <type>
+        <types>EnumRef.HTTP_ТипыXSD</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="44efa414-407b-450f-9420-a2b9cf60f404">
+      <name>Обязательное</name>
+      <synonym>
+        <key>ru</key>
+        <value>Обязательное</value>
+      </synonym>
+      <type>
+        <types>Boolean</types>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+    <attributes uuid="7e8fb342-fcd4-478b-8f47-ee09b75a9f18">
+      <name>Описание</name>
+      <synonym>
+        <key>ru</key>
+        <value>Описание</value>
+      </synonym>
+      <type>
+        <types>String</types>
+        <stringQualifiers>
+          <length>100</length>
+        </stringQualifiers>
+      </type>
+      <minValue xsi:type="core:UndefinedValue"/>
+      <maxValue xsi:type="core:UndefinedValue"/>
+      <dataHistory>Use</dataHistory>
+      <fullTextSearch>Use</fullTextSearch>
+    </attributes>
+  </tabularSections>
+  <forms uuid="f2ec6d52-6c07-46b8-aa71-a26dfd1e76cc">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+  </forms>
+</mdclass:Catalog>

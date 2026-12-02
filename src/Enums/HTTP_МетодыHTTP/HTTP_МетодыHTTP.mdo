@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="dd90dc40-b02d-4a93-86a2-eedd7eb1d02a">
+  <producedTypes>
+    <refType typeId="c78ad373-727e-4192-b11f-bd61d9c4be2d" valueTypeId="bed9617c-568c-41c3-a3e2-49cc23b66e38"/>
+    <listType typeId="15ee5ae4-78bf-44ad-9d59-4de3fc17854a" valueTypeId="afdee12d-8061-4522-9a68-6421fdeb6dcb"/>
+    <managerType typeId="fc836c3e-1f26-4194-b415-11f995c1d120" valueTypeId="dfe89721-5a2a-43f7-989a-337ff8e79542"/>
+  </producedTypes>
+  <name>HTTP_МетодыHTTP</name>
+  <synonym>
+    <key>ru</key>
+    <value>Методы HTTP</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="32e2841d-1bf5-4ba7-ac4e-f2cedb0913d5">
+    <name>GET</name>
+    <synonym>
+      <key>ru</key>
+      <value>GET</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="7adab7b5-35dc-4b1b-b293-7c22246ec127">
+    <name>POST</name>
+    <synonym>
+      <key>ru</key>
+      <value>POST</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="5afd9b3f-4ae1-4b19-ab75-b18005ab5a54">
+    <name>PUT</name>
+    <synonym>
+      <key>ru</key>
+      <value>PUT</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="43d00962-5e24-444e-9faf-0a686934fc3e">
+    <name>DELETE</name>
+    <synonym>
+      <key>ru</key>
+      <value>DELETE</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="b47c97c9-256c-4a23-bd49-e73dd9b5f000">
+    <name>PATCH</name>
+    <synonym>
+      <key>ru</key>
+      <value>PATCH</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

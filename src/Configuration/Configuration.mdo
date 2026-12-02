@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Configuration xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" xmlns:mdclassExtension="http://g5.1c.ru/v8/dt/metadata/mdclass/extension" uuid="e9555d6b-db0b-459d-a3e5-d733d69d621c">
+  <name>HTTPИнтеграция</name>
+  <objectBelonging>Adopted</objectBelonging>
+  <extension xsi:type="mdclassExtension:ConfigurationExtension">
+    <defaultRunMode>Checked</defaultRunMode>
+    <usePurposes>Checked</usePurposes>
+    <commandInterface>Extended</commandInterface>
+    <mainSectionCommandInterface>Extended</mainSectionCommandInterface>
+    <defaultLanguage>Checked</defaultLanguage>
+    <interfaceCompatibilityMode>Checked</interfaceCompatibilityMode>
+    <compatibilityMode>Checked</compatibilityMode>
+    <defaultRoles>Extended</defaultRoles>
+  </extension>
+  <containedObjects classId="9cd510cd-abfc-11d4-9434-004095e12fc7" objectId="437209dc-1985-41f3-baab-13094cc7ff72"/>
+  <containedObjects classId="9fcd25a0-4822-11d4-9414-008048da11f9" objectId="2e1e6245-ee14-4b1d-b453-2bbe9fdace02"/>
+  <containedObjects classId="e3687481-0a87-462c-a166-9f34594f9bba" objectId="cd6d6eb1-10dc-4db8-a6fc-84fdbc05425d"/>
+  <containedObjects classId="9de14907-ec23-4a07-96f0-85521cb6b53b" objectId="d4e707bb-4b56-4e0f-a018-57d0a2bda41c"/>
+  <containedObjects classId="51f2d5d8-ea4d-4064-8892-82951750031e" objectId="6d221d88-7695-4510-a54c-e8e0ce7467af"/>
+  <containedObjects classId="e68182ea-4237-4383-967f-90c1e3370bc7" objectId="9d9069ef-04a7-4dc7-ab72-c661e0e4b5c5"/>
+  <containedObjects classId="fb282519-d103-4dd3-bc12-cb271d631dfc" objectId="2e97ea8f-22f2-41b0-9b95-2bef3fa0c6da"/>
+  <keepMappingToExtendedConfigurationObjectsByIDs>true</keepMappingToExtendedConfigurationObjectsByIDs>
+  <namePrefix>HTTP_</namePrefix>
+  <configurationExtensionCompatibilityMode>8.3.27</configurationExtensionCompatibilityMode>
+  <configurationExtensionPurpose>AddOn</configurationExtensionPurpose>
+  <defaultRunMode>ManagedApplication</defaultRunMode>
+  <usePurposes>PersonalComputer</usePurposes>
+  <scriptVariant>Russian</scriptVariant>
+  <defaultRoles>Role.HTTP_ОсновнаяРоль</defaultRoles>
+  <defaultLanguage>Language.Русский</defaultLanguage>
+  <interfaceCompatibilityMode>TaxiEnableVersion8_2</interfaceCompatibilityMode>
+  <compatibilityMode>8.3.27</compatibilityMode>
+  <languages uuid="37c60365-7970-4eb4-ace6-dda41cdda8a8" extendedConfigurationObject="0663bf5b-bcba-4a40-a862-a0b3baa2d884">
+    <name>Русский</name>
+    <objectBelonging>Adopted</objectBelonging>
+    <extension xsi:type="mdclassExtension:LanguageExtension">
+      <extendedConfigurationObject>Checked</extendedConfigurationObject>
+      <languageCode>Checked</languageCode>
+    </extension>
+    <languageCode>ru</languageCode>
+  </languages>
+  <roles>Role.HTTP_ОсновнаяРоль</roles>
+  <commonModules>CommonModule.HTTP_БезопасноеХранилище</commonModules>
+  <commonModules>CommonModule.HTTP_ИнтеграцияAPI</commonModules>
+  <commonModules>CommonModule.HTTP_МэппингXDTO</commonModules>
+  <commonModules>CommonModule.HTTP_ШаблоныЧестногоЗнака</commonModules>
+  <constants>Constant.HTTP_КлючШифрования</constants>
+  <catalogs>Catalog.HTTP_APIВнешнихСистем</catalogs>
+  <catalogs>Catalog.HTTP_ШаблоныВнешнегоAPI</catalogs>
+  <catalogs>Catalog.HTTP_МэппингОбъектовКонфигурации</catalogs>
+  <enums>Enum.HTTP_РазделыAPI</enums>
+  <enums>Enum.HTTP_МетодыHTTP</enums>
+  <enums>Enum.HTTP_ТипыXSD</enums>
+  <dataProcessors>DataProcessor.HTTP_КонструкторЗапросов</dataProcessors>
+</mdclass:Configuration>

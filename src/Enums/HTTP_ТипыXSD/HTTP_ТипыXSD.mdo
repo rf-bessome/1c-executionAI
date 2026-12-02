@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Enum xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="feadc95c-d7c2-4b4e-9e89-b908624911bd">
+  <producedTypes>
+    <refType typeId="358075d4-48b5-49c0-877b-ce3eb566bd18" valueTypeId="bd13e5b3-669d-4e77-a56c-12c9316669b2"/>
+    <listType typeId="3f447dc1-fe40-49fc-acbb-3abcd35490dc" valueTypeId="51c4b0ac-977f-4f51-ae27-820a5048d136"/>
+    <managerType typeId="e74efd93-4061-4459-8056-116241682651" valueTypeId="a1d418b1-4c8f-42f6-b684-911f11cc8c43"/>
+  </producedTypes>
+  <name>HTTP_ТипыXSD</name>
+  <synonym>
+    <key>ru</key>
+    <value>Типы XSD</value>
+  </synonym>
+  <quickChoice>true</quickChoice>
+  <choiceMode>BothWays</choiceMode>
+  <enumValues uuid="d5a8b816-fbbf-4a9f-b757-89b558e7b2fe">
+    <name>String</name>
+    <synonym>
+      <key>ru</key>
+      <value>xs:string</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="01935392-167b-4c3f-8558-9c631ccb4e94">
+    <name>Decimal</name>
+    <synonym>
+      <key>ru</key>
+      <value>xs:decimal</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="0c01772c-4016-4c4d-ab32-adcac1c1cd20">
+    <name>Integer</name>
+    <synonym>
+      <key>ru</key>
+      <value>xs:integer</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="2e7fc4ac-fe9a-4117-8e82-bcb78315b413">
+    <name>DateTime</name>
+    <synonym>
+      <key>ru</key>
+      <value>xs:dateTime</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="a9a27129-63ce-4f38-9ddf-696edf0f6812">
+    <name>Date</name>
+    <synonym>
+      <key>ru</key>
+      <value>xs:date</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="1f4d263b-e182-47d9-ae72-dfda61fe02ef">
+    <name>Boolean</name>
+    <synonym>
+      <key>ru</key>
+      <value>xs:boolean</value>
+    </synonym>
+  </enumValues>
+  <enumValues uuid="50ee9e55-0d1d-464d-9a41-596d34ba99bb">
+    <name>Base64Binary</name>
+    <synonym>
+      <key>ru</key>
+      <value>xs:base64Binary</value>
+    </synonym>
+  </enumValues>
+</mdclass:Enum>

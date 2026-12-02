@@ -1,0 +1,207 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mdclass:Catalog xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:core="http://g5.1c.ru/v8/dt/mcore" xmlns:mdclass="http://g5.1c.ru/v8/dt/metadata/mdclass" uuid="401acaf8-0fc6-4cff-9186-a7a0f8ff151f">
+  <producedTypes>
+    <objectType typeId="0f65b306-ff5c-4f29-b861-94d46ab7a329" valueTypeId="4d496e15-03fb-45a9-a070-2bde1982ef49"/>
+    <refType typeId="175ce4f5-3522-4662-aae4-a5d11922db28" valueTypeId="602fc3da-26ae-4acf-bb2e-f25bb4266308"/>
+    <selectionType typeId="5185c508-b3b4-46c4-9c06-d821fb0b7303" valueTypeId="96584c10-ffde-40be-83d6-fe78258f459c"/>
+    <listType typeId="ee3d267d-2e37-4bf7-968c-4f4ebc8a93d6" valueTypeId="82d6575f-35a6-4a98-a7e9-634e1276b1dc"/>
+    <managerType typeId="a66003d9-30ae-4af0-bb1a-22a4cf82e4e5" valueTypeId="4eb311f8-f476-4a2d-b9d7-ee2d814d7d82"/>
+  </producedTypes>
+  <name>HTTP_APIВнешнихСистем</name>
+  <synonym>
+    <key>ru</key>
+    <value>API внешних систем</value>
+  </synonym>
+  <useStandardCommands>true</useStandardCommands>
+  <fullTextSearchOnInputByString>DontUse</fullTextSearchOnInputByString>
+  <createOnInput>Use</createOnInput>
+  <fullTextSearch>Use</fullTextSearch>
+  <objectPresentation>
+    <key>ru</key>
+    <value>API внешних систем</value>
+  </objectPresentation>
+  <listPresentation>
+    <key>ru</key>
+    <value>API внешних систем</value>
+  </listPresentation>
+  <levelCount>2</levelCount>
+  <foldersOnTop>true</foldersOnTop>
+  <codeLength>9</codeLength>
+  <descriptionLength>25</descriptionLength>
+  <codeType>String</codeType>
+  <codeAllowedLength>Variable</codeAllowedLength>
+  <checkUnique>true</checkUnique>
+  <autonumbering>true</autonumbering>
+  <defaultPresentation>AsDescription</defaultPresentation>
+  <editType>InDialog</editType>
+  <choiceMode>BothWays</choiceMode>
+  <defaultObjectForm>Catalog.HTTP_APIВнешнихСистем.Form.ФормаЭлемента</defaultObjectForm>
+  <defaultListForm>Catalog.HTTP_APIВнешнихСистем.Form.ФормаСписка</defaultListForm>
+  <attributes uuid="c5ccea73-75e2-496b-b45d-3afe41f168c6">
+    <name>АдресAPI</name>
+    <synonym>
+      <key>ru</key>
+      <value>Адрес API</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>500</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="58bba19f-556a-48f3-ad1c-4ce00a677856">
+    <name>БазовыйПутьAPI</name>
+    <synonym>
+      <key>ru</key>
+      <value>Базовый путь API</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>200</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="f5a6a452-f1f2-445a-b688-d79ee63f8658">
+    <name>ТестовыйКонтур</name>
+    <synonym>
+      <key>ru</key>
+      <value>Тестовый контур</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="74c2938c-59ad-41fa-b037-d1d53eb6c546">
+    <name>Логин</name>
+    <synonym>
+      <key>ru</key>
+      <value>Логин</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="26ebe260-12e5-4062-8d37-27d82f7f5c8f">
+    <name>ИНН</name>
+    <synonym>
+      <key>ru</key>
+      <value>ИНН</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>12</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="e325cddf-7e00-4d56-afe8-451e89affff8">
+    <name>ПарольЗашифрован</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пароль (шифротекст)</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>100</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="471acac6-bf9b-403a-8aaa-5cdbc46462b4">
+    <name>ПарольЗадан</name>
+    <synonym>
+      <key>ru</key>
+      <value>Пароль задан</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="eeca3a96-9dc8-465f-a61b-0701996a5632">
+    <name>ИспользоватьПрокси</name>
+    <synonym>
+      <key>ru</key>
+      <value>Использовать прокси</value>
+    </synonym>
+    <type>
+      <types>Boolean</types>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <attributes uuid="9e63ae3f-d04e-4a75-b348-226283b95124">
+    <name>Комментарий</name>
+    <synonym>
+      <key>ru</key>
+      <value>Комментарий</value>
+    </synonym>
+    <type>
+      <types>String</types>
+      <stringQualifiers>
+        <length>1000</length>
+      </stringQualifiers>
+    </type>
+    <minValue xsi:type="core:UndefinedValue"/>
+    <maxValue xsi:type="core:UndefinedValue"/>
+    <fillValue xsi:type="core:UndefinedValue"/>
+    <fullTextSearch>Use</fullTextSearch>
+    <dataHistory>Use</dataHistory>
+  </attributes>
+  <forms uuid="ffa8b2ad-5181-4f80-8cb3-47ae1614b27c">
+    <name>ФормаЭлемента</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма элемента</value>
+    </synonym>
+  </forms>
+  <forms uuid="d5be539c-8162-408e-a28d-a555e4503022">
+    <name>ФормаСписка</name>
+    <synonym>
+      <key>ru</key>
+      <value>Форма списка</value>
+    </synonym>
+  </forms>
+</mdclass:Catalog>
